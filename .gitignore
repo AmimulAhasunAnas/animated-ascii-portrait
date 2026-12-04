@@ -1,0 +1,8 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Note: my-portrait.js is committed on purpose in this repo — it is the
+# site's default portrait. Visitor uploads never reach this repo; they
+# live only in the visitor's browser storage.

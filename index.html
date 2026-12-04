@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="description" content="Turn any photo into a living ASCII portrait that breathes, blinks and follows your cursor. Upload a photo anytime — it never leaves your browser." />
+  <title>Animated ASCII Portrait</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="portrait" aria-label="An animated portrait drawn with ASCII characters"></canvas>
+
+  <!-- Shown only when no photo is embedded yet -->
+  <div id="welcome" hidden>
+    <h1>Animated ASCII Portrait</h1>
+    <p>Turn any photo into a living, breathing portrait made of characters.<br />
+       Your photo stays on your computer: nothing is uploaded.</p>
+    <label class="button">Choose a photo<input id="picker" type="file" accept="image/*" hidden /></label>
+    <p class="small">or drop one anywhere on this page</p>
+  </div>
+
+  <div id="toast" hidden></div>
+
+  <div id="toolbar">
+    <label class="tool-btn">Change photo<input id="picker2" type="file" accept="image/*" hidden /></label>
+    <button class="tool-btn" id="reset-photo" type="button">Reset</button>
+  </div>
+  <div id="hint">Move to look around · Click for a ripple · <b>C</b> set up eyes · <b>T</b> theme · <b>S</b> save PNG · <b>R</b> replay · Drop a photo anytime</div>
+  <div id="credit">Based on <a href="https://github.com/aiwithaarzoo/animated-ASCII-portrait">aiwithaarzoo/animated-ASCII-portrait</a> (MIT) · Your photo never leaves your browser</div>
+
+  <script src="portrait.js"></script>
+  <!-- Your own photo + settings (created by tools/embed-photo.js, never committed) -->
+  <script src="my-portrait.js" onerror="this.remove()"></script>
+  <script src="animated-ascii.js"></script>
+</body>
+</html>

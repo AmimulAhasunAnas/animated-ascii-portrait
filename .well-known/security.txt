@@ -1,0 +1,4 @@
+Contact: https://github.com/AmimulAhasunAnas
+Expires: 2027-12-04T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://amimulahasunanas.github.io/animated-ascii-portrait/.well-known/security.txt

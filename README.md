@@ -9,8 +9,7 @@ Plain HTML + CSS + JavaScript on a `<canvas>`. No libraries, no build step, no s
 **Your photo never leaves your browser** — uploads are processed locally and remembered
 only in your own browser storage.
 
-Based on [aiwithaarzoo/animated-ASCII-portrait](https://github.com/aiwithaarzoo/animated-ASCII-portrait)
-(MIT). This version adds a persistent **Change photo** button, browser-local saving of your
+This version adds a persistent **Change photo** button, browser-local saving of your
 photo and eye set-up, a Reset to the default portrait, and a Content-Security-Policy.
 
 ## Use it
@@ -60,4 +59,4 @@ transparent cut-out. Around 700–1200 px wide is plenty.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Original work © aiwithaarzoo; free to use, change and share.
+MIT — see [LICENSE](LICENSE).
